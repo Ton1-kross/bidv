@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+
+# Dữ liệu local (data đã lên JSONbin rồi, không cần push)
+resources.json
+
+# Editor
+.vscode/
+.idea/
+*.swp

@@ -1,0 +1,44 @@
+# BIDV Course Scraping Progress
+
+## Module 2: Bộ môn Kiến thức chung - BIDV
+Link: https://ub.net/khoa-hoc/bo-mon-kien-thuc-chung-bidv.html
+
+### Tasks:
+- [x] Open module URL
+- [x] Locate course syllabus/content section
+- [x] Expand all sections/chapters
+- [x] Extract course title and description
+- [/] Extract all chapters and lessons (including titles, durations, topics)
+- [ ] Compile final report
+
+### Data Scraped:
+- Course Title: Bộ môn Kiến thức chung - BIDV
+- Course Description: Khóa học phù hợp cho các ứng viên tham gia kỳ thi tuyển dụng vào hệ thống Ngân hàng BIDV. Bao gồm 6 chuyên đề chuyên sâu, 15 học phần, 21 bài giảng video, 13 bài tập thực hành, 19 học liệu bổ trợ.
+- Learning Objectives:
+  - IQ và Toán logic: Phát triển kỹ năng tư duy logic, giải quyết vấn đề và làm quen với các bài kiểm tra IQ thường gặp trong thi tuyển.
+  - Quản trị rủi ro: Nắm vững các nguyên tắc và phương pháp quản lý rủi ro trong hoạt động ngân hàng.
+  - Quy định về thuế: Hiểu rõ các luật thuế GTGT, Thu nhập doanh nghiệp, Thu nhập cá nhân.
+  - Kiến thức kinh tế - xã hội: Cập nhật các thông tin, kiến thức vĩ mô và hiểu biết chung phục vụ thi tuyển.
+  - Hiểu biết chung về BIDV: Tìm hiểu lịch sử hình thành, mạng lưới và các văn bản quy định chung của BIDV.
+- Content:
+  - Học phần 1: IQ & Toán Logic
+    - Bài học 1: Giới thiệu chung (Video Giới thiệu: 2:11, Video Kết cấu: 1:28, Tài liệu PDF)
+    - Bài học 2: IQ hình ảnh (Video: 25:31, Bài tập trắc nghiệm, Tài liệu PDF)
+    - Bài học 3: IQ số (Video: 18:31, Bài tập trắc nghiệm, Tài liệu PDF)
+    - Bài học 4: IQ chữ (Video: 11:27, Bài tập trắc nghiệm, Tài liệu PDF)
+    - Bài học 5: Toán logic (Video: 11:03, Bài tập trắc nghiệm, Tài liệu PDF)
+    - Bài học 6: Hệ thống kiến thức (Video Giải đề thi thật: 25:12)
+  - Học phần 2: Kinh tế - Xã hội
+    - Bài học 1: Kiến thức kinh tế - xã hội (Tài liệu PDF, Câu hỏi trắc nghiệm: 20 câu)
+  - Học phần 3: Thuế
+    - Bài học 1: Luật Thuế giá trị gia tăng (Tài liệu PDF: Tóm tắt, Sửa đổi, So sánh thay đổi 2026; Câu hỏi trắc nghiệm: 26 câu; Bộ câu hỏi tổng hợp: 51 câu)
+    - Bài học 2: Luật Thuế thu nhập doanh nghiệp (Câu hỏi trắc nghiệm: 28 câu; Tài liệu PDF: Tóm tắt, Sửa đổi, So sánh thay đổi 2026)
+    - Bài học 3: Luật thuế Thu nhập cá nhân (Tài liệu PDF: Tóm tắt, Sửa đổi; Câu hỏi trắc nghiệm: 10 câu; Bài tập tổng hợp: 10 câu)
+  - Học phần 4: Quản trị rủi ro
+    - Bài học tổng hợp (Câu hỏi trắc nghiệm: 19 câu)
+  - Học phần 5: Các văn bản pháp luật khác
+    - Bài học 1: Luật đầu tư (Văn bản pháp luật PDF, Mục lục tra cứu PDF, Điểm trọng tâm PDF)
+    - Bài học 2: Luật kinh doanh Bất động sản (Văn bản pháp luật PDF, Mục lục tra cứu PDF, Điểm trọng tâm PDF)
+    - Bài học 3: Luật đấu thầu (Văn bản pháp luật PDF, Mục lục tra cứu PDF, Điểm trọng tâm PDF)
+  - Học phần 6: Hiểu biết chung
+    - Bài học tổng hợp (Hệ thống văn bản kiến thức chung BIDV PDF, Câu hỏi trắc nghiệm: 48 câu)

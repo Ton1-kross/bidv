@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIDV QHKH – Lộ trình Ôn thi Nghiệp vụ</title>
+  <meta name="description" content="Nền tảng ôn thi ngân hàng BIDV vị trí QHKH/Tín dụng với 6 module chuyên sâu: Pháp lý, Kiến thức chung, Tài chính doanh nghiệp, Nghiệp vụ tín dụng, Tiếng Anh ngân hàng và Kinh tế học." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🏦</span>
+        <div class="logo-text">
+          <span class="logo-title">BIDV</span>
+          <span class="logo-sub">Luyện thi QHKH / Tín dụng</span>
+        </div>
+      </div>
+      <nav class="header-nav">
+        <button class="btn-home" id="btnHome" onclick="showHome()">🏠 Tổng quan</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== OVERVIEW PAGE ===== -->
+  <main id="pageHome" class="page active">
+    <div class="hero">
+      <div class="hero-badge">Lộ trình ôn thi 2026</div>
+      <h1 class="hero-title">6 Module Ôn Thi<br /><span class="gradient-text">BIDV – Vị trí QHKH</span></h1>
+      <p class="hero-desc">Hệ thống kiến thức toàn diện từ Pháp lý, Tài chính đến Nghiệp vụ tín dụng & Tiếng Anh chuyên ngành</p>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">6</span><span class="stat-lbl">Module</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">197+</span><span class="stat-lbl">Bài giảng</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">60+</span><span class="stat-lbl">Bài tập</span></div>
+      </div>
+    </div>
+
+    <div class="modules-grid">
+
+      <div class="module-card" id="card1" onclick="showModule(1)">
+        <div class="card-accent" style="--accent:#4f46e5"></div>
+        <div class="card-header">
+          <div class="card-icon" style="background:linear-gradient(135deg,#4f46e5,#818cf8)">⚖️</div>
+          <div class="card-badge">Module 1</div>
+        </div>
+        <h2 class="card-title">Pháp lý Ngân hàng</h2>
+        <p class="card-desc">Luật TCTD 2024, Phân loại nợ & Trích lập dự phòng, Giới hạn an toàn trong hoạt động ngân hàng.</p>
+        <div class="card-meta">
+          <span>3 chuyên đề</span>
+          <span>31 video</span>
+          <span>8 bài tập</span>
+        </div>
+        <div class="card-arrow">→</div>
+      </div>
+
+      <div class="module-card" id="card2" onclick="showModule(2)">
+        <div class="card-accent" style="--accent:#0891b2"></div>
+        <div class="card-header">
+          <div class="card-icon" style="background:linear-gradient(135deg,#0891b2,#38bdf8)">🏛️</div>
+          <div class="card-badge">Module 2</div>
+        </div>
+        <h2 class="card-title">Kiến thức Chung – BIDV</h2>
+        <p class="card-desc">IQ & Toán logic, Kinh tế xã hội, Thuế, Quản trị rủi ro, Văn bản pháp luật & Hiểu biết về BIDV.</p>
+        <div class="card-meta">
+          <span>6 học phần</span>
+          <span>21 video</span>
+          <span>13 bài tập</span>
+        </div>
+        <div class="card-arrow">→</div>
+      </div>
+
+      <div class="module-card" id="card3" onclick="showModule(3)">
+        <div class="card-accent" style="--accent:#059669"></div>
+        <div class="card-header">
+          <div class="card-icon" style="background:linear-gradient(135deg,#059669,#34d399)">📊</div>
+          <div class="card-badge">Module 3</div>
+        </div>
+        <h2 class="card-title">Tài chính Doanh nghiệp</h2>
+        <p class="card-desc">BCTC, Phân tích chỉ số tài chính, Đánh giá dự án, Lãi suất & Giá trị thời gian của tiền.</p>
+        <div class="card-meta">
+          <span>10 chuyên đề</span>
+          <span>197 video</span>
+          <span>39 bài tập</span>
+        </div>
+        <div class="card-arrow">→</div>
+      </div>
+
+      <div class="module-card" id="card4" onclick="showModule(4)">
+        <div class="card-accent" style="--accent:#dc2626"></div>
+        <div class="card-header">
+          <div class="card-icon" style="background:linear-gradient(135deg,#dc2626,#f87171)">💳</div>
+          <div class="card-badge">Module 4</div>
+        </div>
+        <h2 class="card-title">Nghiệp vụ Tín dụng</h2>
+        <p class="card-desc">Cho vay, Bảo lãnh, Bảo đảm tín dụng, Quy trình & Thẩm định tín dụng, Bài tập tính lãi vay.</p>
+        <div class="card-meta">
+          <span>10 học phần</span>
+          <span>Đa dạng bài học</span>
+        </div>
+        <div class="card-arrow">→</div>
+      </div>
+
+      <div class="module-card" id="card5" onclick="showModule(5)">
+        <div class="card-accent" style="--accent:#d97706"></div>
+        <div class="card-header">
+          <div class="card-icon" style="background:linear-gradient(135deg,#d97706,#fbbf24)">🌐</div>
+          <div class="card-badge">Module 5</div>
+        </div>
+        <h2 class="card-title">Tiếng Anh Ngân hàng</h2>
+        <p class="card-desc">Từ vựng chuyên ngành Tín dụng, Phương thức thanh toán, Kinh tế vĩ mô & Kỹ năng giao tiếp RM.</p>
+        <div class="card-meta">
+          <span>4 chủ đề</span>
+          <span>Từ vựng chuyên sâu</span>
+        </div>
+        <div class="card-arrow">→</div>
+      </div>
+
+      <div class="module-card" id="card6" onclick="showModule(6)">
+        <div class="card-accent" style="--accent:#7c3aed"></div>
+        <div class="card-header">
+          <div class="card-icon" style="background:linear-gradient(135deg,#7c3aed,#c084fc)">📈</div>
+          <div class="card-badge">Module 6</div>
+        </div>
+        <h2 class="card-title">Kinh tế học</h2>
+        <p class="card-desc">Sản lượng quốc gia, Tổng cung & Tổng cầu, Chính sách tài khóa, Tiền tệ, Ngoại hối & Lạm phát.</p>
+        <div class="card-meta">
+          <span>6 học phần</span>
+          <span>Kinh tế vĩ mô</span>
+        </div>
+        <div class="card-arrow">→</div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ===== MODULE DETAIL PAGE ===== -->
+  <main id="pageDetail" class="page">
+    <div class="detail-container">
+      <button class="back-btn" onclick="showHome()">← Quay lại tổng quan</button>
+      <div id="moduleContent" class="module-content"></div>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
